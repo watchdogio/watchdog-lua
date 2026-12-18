@@ -1,12 +1,10 @@
 # Watchdog for Lua
 
-[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-lua/releases/tag/v0.1.1)
+[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-lua/releases/tag/v0.1.1) [![LuaRocks 0.1.1-1](https://img.shields.io/badge/LuaRocks-0.1.1--1-007a5a)](https://luarocks.org/modules/watchdogio/watchdog-tracker)
 
 Send a screen view or custom action using Lua-cURL and lua-cjson.
 
 ## Install
-
-[Download the v0.1.1 source](https://github.com/watchdogio/watchdog-lua/archive/refs/tags/v0.1.1.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-lua/releases/tag/v0.1.1).
 
 Use Lua 5.4 with LuaRocks, libcurl development headers and system CA certificates.
 
