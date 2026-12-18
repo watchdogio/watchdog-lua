@@ -1,12 +1,12 @@
 # Watchdog for Lua
 
-[![GitHub v0.1.0](https://img.shields.io/badge/GitHub-v0.1.0-24292f)](https://github.com/watchdogio/watchdog-lua/releases/tag/v0.1.0)
+[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-lua/releases/tag/v0.1.1)
 
 Send a screen view or custom action using Lua-cURL and lua-cjson.
 
 ## Install
 
-[Download the v0.1.0 source](https://github.com/watchdogio/watchdog-lua/archive/refs/tags/v0.1.0.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-lua/releases/tag/v0.1.0).
+[Download the v0.1.1 source](https://github.com/watchdogio/watchdog-lua/archive/refs/tags/v0.1.1.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-lua/releases/tag/v0.1.1).
 
 Use Lua 5.4 with LuaRocks, libcurl development headers and system CA certificates.
 
@@ -56,3 +56,7 @@ Requests describe the device making the call. Native apps usually omit `Origin`.
 ## Development
 
 Run `lua5.4 test.lua` with both dependencies installed. Check the rockspec with `luarocks --lua-version=5.4 lint *.rockspec`.
+
+## License
+
+[MIT](https://github.com/watchdogio/watchdog-lua/blob/v0.1.1/LICENSE) · Copyright 2026 Watchdog.io
